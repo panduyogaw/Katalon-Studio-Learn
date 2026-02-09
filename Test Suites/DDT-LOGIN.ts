@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>DDT-LOGIN</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>3</numberOfRerun>
+   <pageLoadTimeout>10</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>true</rerunImmediately>
+   <testSuiteGuid>1b570e34-5600-4255-94ca-02b760cd0373</testSuiteGuid>
+   <testCaseLink>
+      <guid>ca648f2d-2db7-40f5-9a36-32c11a993be8</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <iterationNameVariable>
+         <defaultValue>''</defaultValue>
+         <description></description>
+         <id>44f7b6eb-4d9a-4905-828b-ced64c525590</id>
+         <masked>false</masked>
+         <name>password</name>
+      </iterationNameVariable>
+      <testCaseId>Test Cases/DDT - TC001 - Login Valid</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>dd36b332-3504-457b-9bcb-b8b478408198</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/Data Excel</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>dd36b332-3504-457b-9bcb-b8b478408198</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>username</value>
+         <variableId>9ebd0347-2e93-40ad-9450-5acd2e3fa15c</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>dd36b332-3504-457b-9bcb-b8b478408198</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>password</value>
+         <variableId>44f7b6eb-4d9a-4905-828b-ced64c525590</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>

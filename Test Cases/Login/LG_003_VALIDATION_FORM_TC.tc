@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>LG_003_VALIDATION_FORM_TC</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9818b847-ca0e-44a2-b9e8-55d7c5db60d6</testCaseGuid>
+</TestCaseEntity>
